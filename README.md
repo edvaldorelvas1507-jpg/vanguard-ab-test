@@ -44,7 +44,7 @@ Los datos son de Ironhack (clientes del experimento, demografía y registros web
 Tablero de Trello: https://trello.com/b/OgZDIu4g/vanguard-a-b-test-proyecto-2
 
 ## Presentación
-Diapositivas online: _pendiente de añadir_
+Diapositivas online: [Vanguard_AB_test_resultados.pdf](https://github.com/edvaldorelvas1507-jpg/vanguard-ab-test/blob/main/slides/Vanguard_AB_test_resultados.pdf)
 
 ## Cómo reproducirlo
 1. Crear un entorno virtual e instalar `pandas`, `numpy`, `scipy`, `statsmodels` y `jupyter`.
